@@ -1,3 +1,4 @@
+## GPS and GPS Jammers
 * [4 Popular Methods of GPS Jammers](http://gpssystems.net/gps-jamming)
 * [Signal Processing Techniques for Anti-Jamming GPS](https://www1.villanova.edu/content/dam/villanova/engineering/research/Wireless_Signal_Processing.pdf)
 * [GPS (L1) Jammers](http://servv89pn0aj.sn.sourcedns.com/~gbpprorg/mil/gps/)
@@ -10,3 +11,9 @@
 * [GPS Delay Spoofing Experiments](http://servv89pn0aj.sn.sourcedns.com/~gbpprorg/mil/gps4/index.html)
 * [GPS Spoffing Detection System](http://servv89pn0aj.sn.sourcedns.com/~gbpprorg/mil/gps4/cctec_spoofing_detection.jpg)
 * [Spoffing Civil GPS-Based Timing](http://servv89pn0aj.sn.sourcedns.com/~gbpprorg/mil/gps4/humphreys.pdf)
+
+##Direction of Origin(DOA)
+* [Signal Sorting Methods and Direction](http://www.phys.hawaii.edu/~anita/new/papers/militaryHandbook/sig-sort.pdf)
+* [Direction Of Arrival Estimation Using Antenna Arrays](http://scholar.lib.vt.edu/theses/available/etd-10022008-063154/unrestricted/LD5655.V855_1996.M843.pdf)
+* [Direction of Arrival Etimation in Interference & Multipath Propagation](http://www.girdsystems.com/pdf/GIRD_Systems_DOA_Multipath.pdf)
+* [A New Method of DOA Estimation for Uniform Antenna Array](http://www.wseas.us/e-library/transactions/signal/2009/32-850.pdf)

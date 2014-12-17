@@ -14,7 +14,10 @@
 * [Chirped pulses](http://setiathome.berkeley.edu/ap_chirp.php)
 * [J911: Fast Jammer Detection and Location Using Cell-Phone Crowd-Sourcings](http://gpsworld.com/j911-fast-jammer-detection-10720/)
 * [GPS Jamming in A Laboratory Environment](http://fas.org/spp/military/program/nav/labjam.pdf)
-
+* [Design of Anti-GPS for Reasons of Security](http://www.wseas.us/e-library/conferences/2009/houston/AAMCIS2/AAMCIS2-36.pdf)
+* [Characterization of the effects of CW and pulse CW 
+interference on the GPS signal quality](http://www.gmat.unsw.edu.au/snap/publications/asghar_etal2008a.pdf)
+* [Interference](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0CCUQFjAB&url=http%3A%2F%2Fcourses.ae.utexas.edu%2Fase389p7%2Fprojects%2Fwoodman%2FInterference%2FInterferrence.doc&ei=peGRVL6lHsTboATCgoHgDg&usg=AFQjCNE4kCXd9C1wg_IYAK3tN4MqqZpfIg) covers signals in base band that mimic atributes of a satilite transmiting in the L1 band
 ##Direction of Arrival(DOA)
 * [Signal Sorting Methods and Direction](http://www.phys.hawaii.edu/~anita/new/papers/militaryHandbook/sig-sort.pdf)
 * [Direction Of Arrival Estimation Using Antenna Arrays](http://scholar.lib.vt.edu/theses/available/etd-10022008-063154/unrestricted/LD5655.V855_1996.M843.pdf)

@@ -1,4 +1,4 @@
-# GPS JAMMING Detection
+# GPS Jamming Detection
 ## Problem Task
 Many trucking logistics companies make use of GPS tracking devices in order to reduce fuel usage, 
 reduce driver overtime and fatigue, and reduce unauthorized vehicle use. In addition, there exist third 

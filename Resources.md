@@ -18,3 +18,5 @@
 * [Direction Of Arrival Estimation Using Antenna Arrays](http://scholar.lib.vt.edu/theses/available/etd-10022008-063154/unrestricted/LD5655.V855_1996.M843.pdf)
 * [Direction of Arrival Etimation in Interference & Multipath Propagation](http://www.girdsystems.com/pdf/GIRD_Systems_DOA_Multipath.pdf)
 * [A New Method of DOA Estimation for Uniform Antenna Array](http://www.wseas.us/e-library/transactions/signal/2009/32-850.pdf)
+* [Signal Acquisition and Tracking of
+Chirp-Style GPS Jammers](http://gps.mae.cornell.edu/Paper_F5_2_ION_GNSS_2013b.pdf)

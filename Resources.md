@@ -11,6 +11,7 @@
 * [GPS Delay Spoofing Experiments](http://servv89pn0aj.sn.sourcedns.com/~gbpprorg/mil/gps4/index.html)
 * [GPS Spoffing Detection System](http://servv89pn0aj.sn.sourcedns.com/~gbpprorg/mil/gps4/cctec_spoofing_detection.jpg)
 * [Spoffing Civil GPS-Based Timing](http://servv89pn0aj.sn.sourcedns.com/~gbpprorg/mil/gps4/humphreys.pdf)
+* [Chirped pulses](http://setiathome.berkeley.edu/ap_chirp.php)
 
 ##Direction of Arrival(DOA)
 * [Signal Sorting Methods and Direction](http://www.phys.hawaii.edu/~anita/new/papers/militaryHandbook/sig-sort.pdf)

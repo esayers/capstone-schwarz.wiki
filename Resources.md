@@ -12,6 +12,8 @@
 * [GPS Spoffing Detection System](http://servv89pn0aj.sn.sourcedns.com/~gbpprorg/mil/gps4/cctec_spoofing_detection.jpg)
 * [Spoffing Civil GPS-Based Timing](http://servv89pn0aj.sn.sourcedns.com/~gbpprorg/mil/gps4/humphreys.pdf)
 * [Chirped pulses](http://setiathome.berkeley.edu/ap_chirp.php)
+* [J911: Fast Jammer Detection and Location Using Cell-Phone Crowd-Sourcings](http://gpsworld.com/j911-fast-jammer-detection-10720/)
+* [GPS Jamming in A Laboratory Environment](http://fas.org/spp/military/program/nav/labjam.pdf)
 
 ##Direction of Arrival(DOA)
 * [Signal Sorting Methods and Direction](http://www.phys.hawaii.edu/~anita/new/papers/militaryHandbook/sig-sort.pdf)

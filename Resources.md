@@ -18,6 +18,9 @@
 * [Characterization of the effects of CW and pulse CW 
 interference on the GPS signal quality](http://www.gmat.unsw.edu.au/snap/publications/asghar_etal2008a.pdf)
 * [Interference](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0CCUQFjAB&url=http%3A%2F%2Fcourses.ae.utexas.edu%2Fase389p7%2Fprojects%2Fwoodman%2FInterference%2FInterferrence.doc&ei=peGRVL6lHsTboATCgoHgDg&usg=AFQjCNE4kCXd9C1wg_IYAK3tN4MqqZpfIg) covers signals in base band that mimic atributes of a satilite transmiting in the L1 band <br>
+* [Simple CW GPS Jammer](http://blockyourid.com/~gbpprorg/mil/gps3/index.html)
+* [Cellular Phone/GPS "Burst" Tracking Device Jammer](http://blockyourid.com/~gbpprorg/mil/track/index.html)
+* [GPS Jamming](http://www.smithspower.com/SiteMedia/SiteResources/WhitePapersandTechnicalNotes/1474-002.pdf?ext=.pdf)
 
 ##Direction of Arrival(DOA)
 * [Signal Sorting Methods and Direction](http://www.phys.hawaii.edu/~anita/new/papers/militaryHandbook/sig-sort.pdf)
@@ -26,3 +29,4 @@ interference on the GPS signal quality](http://www.gmat.unsw.edu.au/snap/publica
 * [A New Method of DOA Estimation for Uniform Antenna Array](http://www.wseas.us/e-library/transactions/signal/2009/32-850.pdf)
 * [Signal Acquisition and Tracking of
 Chirp-Style GPS Jammers](http://gps.mae.cornell.edu/Paper_F5_2_ION_GNSS_2013b.pdf)
+* [Essentials of Positioning and Location Technology](https://books.google.com/books?id=j9cgAwAAQBAJ&pg=PA159&lpg=PA159&dq=Harmonic+jamming+a+GPS+receiver&source=bl&ots=pdU6gb3k0G&sig=bn7Yk2Rjpe2e_SGXLKOexyG_pDI&hl=en&sa=X&ei=h-qRVJjrENXZoASL_IGoDw&ved=0CFcQ6AEwCTgU#v=onepage&q=Harmonic%20jamming%20a%20GPS%20receiver&f=false)

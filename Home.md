@@ -10,7 +10,7 @@ to individuals operating outside of the law. For this capstone project we would 
 prototype a device that is capable of detecting when these jamming devices are being utilized.
 
 ## Project Team
-### Sponser
+### Sponsor
 Rohde & Schwarz
 ### Design Team Adviser
 Dr. Li Fu

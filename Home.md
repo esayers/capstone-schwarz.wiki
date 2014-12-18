@@ -19,4 +19,4 @@ Lorenzen Devin (RF/Analog, Signals Analysis)<br>
 Noh Hanjae (Embedded Systems)<br>
 Sayers Edward (Embedded Systems)<br>
 Wilson Benjamin (RF/Analog)<br>
-Wong Chi (IC, VLSI)<br>
+Wong Chi (IC/VLSI)<br>

@@ -15,7 +15,7 @@ Rohde & Schwarz
 ### Design Team Adviser
 Dr. Li Fu
 ### Design Team
-Lorenzen Devin (RF/Analog, Signals Analysis)<br>
+Lorenzen Devin (RF/Analog, Signal Analysis)<br>
 Noh Hanjae (Embedded Systems)<br>
 Sayers Edward (Embedded Systems)<br>
 Wilson Benjamin (RF/Analog)<br>

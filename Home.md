@@ -12,7 +12,7 @@ prototype a device that is capable of detecting when these jamming devices are b
 ## Project Team
 ### Sponsor
 Rohde & Schwarz
-### Design Team Adviser
+### Design Team Advisor
 Dr. Li Fu
 ### Design Team
 Lorenzen Devin (RF/Analog, Signals Analysis)<br>

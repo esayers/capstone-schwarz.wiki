@@ -21,6 +21,8 @@ interference on the GPS signal quality](http://www.gmat.unsw.edu.au/snap/publica
 * [Simple CW GPS Jammer](http://blockyourid.com/~gbpprorg/mil/gps3/index.html)
 * [Cellular Phone/GPS "Burst" Tracking Device Jammer](http://blockyourid.com/~gbpprorg/mil/track/index.html)
 * [GPS Jamming](http://www.smithspower.com/SiteMedia/SiteResources/WhitePapersandTechnicalNotes/1474-002.pdf?ext=.pdf)
+* [Signal Characteristics of Civil GPS
+Jammers](http://gps.mae.cornell.edu/Paper_C3_3_ION_GNSS_2011b.pdf)
 
 ##Direction of Arrival(DOA)
 * [Signal Sorting Methods and Direction](http://www.phys.hawaii.edu/~anita/new/papers/militaryHandbook/sig-sort.pdf)
@@ -30,5 +32,3 @@ interference on the GPS signal quality](http://www.gmat.unsw.edu.au/snap/publica
 * [Signal Acquisition and Tracking of
 Chirp-Style GPS Jammers](http://gps.mae.cornell.edu/Paper_F5_2_ION_GNSS_2013b.pdf)
 * [Essentials of Positioning and Location Technology](https://books.google.com/books?id=j9cgAwAAQBAJ&pg=PA159&lpg=PA159&dq=Harmonic+jamming+a+GPS+receiver&source=bl&ots=pdU6gb3k0G&sig=bn7Yk2Rjpe2e_SGXLKOexyG_pDI&hl=en&sa=X&ei=h-qRVJjrENXZoASL_IGoDw&ved=0CFcQ6AEwCTgU#v=onepage&q=Harmonic%20jamming%20a%20GPS%20receiver&f=false)
-* [Signal Characteristics of Civil GPS
-Jammers](http://gps.mae.cornell.edu/Paper_C3_3_ION_GNSS_2011b.pdf)

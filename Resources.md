@@ -23,6 +23,14 @@ interference on the GPS signal quality](http://www.gmat.unsw.edu.au/snap/publica
 * [GPS Jamming](http://www.smithspower.com/SiteMedia/SiteResources/WhitePapersandTechnicalNotes/1474-002.pdf?ext=.pdf)
 * [Signal Characteristics of Civil GPS
 Jammers](http://gps.mae.cornell.edu/Paper_C3_3_ION_GNSS_2011b.pdf)
+* [Personal Privacy Jammers: Locating Jersey PPDs Jamming GBAS Safety-of-Life Signals](http://gpsworld.com/personal-privacy-jammers-12837/)
+* [Characterization of GNSS Jammers](http://mycoordinates.org/characterization-of-gnss-jammers/)
+* [Low Budget GNSS Jammer](https://www.nav.ei.tum.de/fileadmin/w00bkq/www/colloquium_kraus_slides.pdf)
+* [Studying the Effects of Interference on GNSS 
+Signals](http://www.spirentfederal.com/gps/documents/Studying_the_Effects_of_Interference_on_GNSS_Signals.pdf)
+* [GNSS Spoofing Detection Using High-Frequency 
+Antenna Motion and Carrier-Phase Data](http://gps.mae.cornell.edu/Paper_F5_8_ION_GNSS_2013b.pdf)
+* [GNSS Spoofing Detection Based on Signal Power Measurements: Statistical Analysis](http://www.hindawi.com/journals/ijno/2012/313527/)
 
 ##Direction of Arrival(DOA)
 * [Signal Sorting Methods and Direction](http://www.phys.hawaii.edu/~anita/new/papers/militaryHandbook/sig-sort.pdf)

@@ -9,10 +9,7 @@ interference on the GPS signal quality](http://www.gmat.unsw.edu.au/snap/publica
 * [Chirped pulses](http://setiathome.berkeley.edu/ap_chirp.php)
 * [Design of Anti-GPS for Reasons of Security](http://www.wseas.us/e-library/conferences/2009/houston/AAMCIS2/AAMCIS2-36.pdf)
 * [Detailed GPS Jamming and Spoofing Information](http://servv89pn0aj.sn.sourcedns.com/~gbpprorg/mil/gps/sajat-honlap-ingyen--sokoldal_hu-GPSjam1.pdf)
-* [Evaluation of the Effect of 
-Radio Frequency Interference on 
-Global Positioning System (GPS) Receivers 
-via GPS Simulation](file:///C:/Users/Devin.Lorenzen/Downloads/paper%202.pdf)
+* [Evaluation of the Effect of Radio Frequency Interference on Global Positioning System (GPS) Receivers via GPS Simulation](http://www.researchgate.net/profile/Dinesh_Sathyamoorthy/publication/264424108_Evaluation_of_the_Effect_of_Radio_Frequency_Interference_on_Global_Positioning_System_(GPS)_Receivers_via_GPS_Simulation/links/53dece440cf2a76fb6680347.pdf.)
 * [GNSS Spoofing Detection Based on Signal Power Measurements: Statistical Analysis](http://www.hindawi.com/journals/ijno/2012/313527/)
 * [GNSS Spoofing Detection Using High-Frequency 
 Antenna Motion and Carrier-Phase Data](http://gps.mae.cornell.edu/Paper_F5_8_ION_GNSS_2013b.pdf)

@@ -16,7 +16,7 @@ Rohde & Schwarz
 Dr. Li Fu
 ### Design Team
 Lorenzen Devin (RF/Analog, Signal Analysis)<br>
-Noh Hanjae (Embedded Systems)<br>
+Noh Hanjae (IC Design)<br>
 Sayers Edward (Embedded Systems)<br>
 Wilson Benjamin (RF/Analog)<br>
 Wong Chi (IC/VLSI)<br>

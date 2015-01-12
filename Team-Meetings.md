@@ -24,7 +24,7 @@ Suet 20 conference room.
 1. Ben
 2. Chi
 3. Devin
-4. Edward
+4. Edward 11:00 - 11:30
 5. Hanjae
 
 ###Meeting Topics

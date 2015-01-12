@@ -5,8 +5,8 @@ Suite 20 conference room.
 
 ###Attendees
 1. Chi
-2. Edward
-3. Devin
+2. Devin
+3. Edward
 
 (sick-Hanjae)
 ###Meeting Topics
@@ -45,7 +45,7 @@ Suite 20 conference room.
 5. Adjusting sponsor meeting frequency.
 6. Set up weekly team meetings.
 7. Standardize WPR.
-8. Go over project schedule (Gant Chart). <br>
+8. Go over project schedule (Gantt Chart). <br>
 
 ###Decisions Made <br>
 5) The team decided that after the project schedule is submitted, sponsor meetings can be cut to every other week. <br>

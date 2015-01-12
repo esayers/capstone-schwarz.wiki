@@ -1,24 +1,34 @@
 
 ## Team Meeting for 1/12/15 10:00 AM - 11:00 AM
 ###Location
-Suet 20 conference room.
+Suite 20 conference room.
 
 ###Attendees
+1. Chi
+2. Edward
+3. Devin
 
+(sick-Hanjae)
 ###Meeting Topics
 1. Review Weekly progress reports.
-2. Review Design Requirements.
+2. <s>Review Design Requirements.
 3. Discuss ideas for how to present tracked meeting minute on the wiki.
 4. Review the new forums.
 5. Discuss new topic ideas for forums.
 6. Discuss Solution Methods and form ideas.
+7. Team meeting times.
+8. Review Gantt-Chart
 
 ###Decisions Made <br>
 
+3) Add Contents section to the Wiki for easy navigation. <br>
+4) Agreed to use forums regularly for discussion. <br>
+7) Opening discussion for new meeting times on forums. <br>
+8) Decided the team need more research time before coming up with a System Design. <br>
 
 ## Team Meeting for 1/05/15 11:00 AM – 12:00 AM
 ###Location
-Suet 20 conference room.
+Suite 20 conference room.
 
 ###Attendees
 1. Ben

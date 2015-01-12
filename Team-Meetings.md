@@ -6,11 +6,12 @@ Suet 20 conference room.
 ###Attendees
 
 ###Meeting Topics
-1. Review Design Requirements.
-2. Discuss ideas for how to present tracked meeting minute on the wiki.
-3. Review the new forums.
-4. Discuss new topic ideas for forums.
-5. Discuss Solution Methods and form ideas.
+1. Review Weekly progress reports.
+2. Review Design Requirements.
+3. Discuss ideas for how to present tracked meeting minute on the wiki.
+4. Review the new forums.
+5. Discuss new topic ideas for forums.
+6. Discuss Solution Methods and form ideas.
 
 ###Decisions Made <br>
 

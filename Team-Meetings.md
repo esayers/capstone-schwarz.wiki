@@ -1,5 +1,8 @@
+###Table of Contents
+* [1/12/15 Meeting](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-11215-1000-am---1140-am)
+* [1/05/15 Meeting](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-10515-1100-am--1200-am)
 
-## Team Meeting for 1/12/15 10:00 AM - 11:00 AM
+## Team Meeting for 1/12/15 10:00 AM - 11:40 AM
 ###Location
 Suite 20 conference room.
 
@@ -21,7 +24,7 @@ Suite 20 conference room.
 
 ###Decisions Made <br>
 
-3) Add Contents section to the Wiki for easy navigation. <br>
+3) Add Contents section to the Wiki team meeting page for easy navigation. <br>
 4) Agreed to use forums regularly for discussion. <br>
 7) Opening discussion for new meeting times on forums. <br>
 8) Decided the team need more research time before coming up with a System Design. <br>

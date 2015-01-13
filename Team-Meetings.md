@@ -37,7 +37,7 @@ Suite 20 conference room 05.
 ###Location
 Suite 20 conference room 05.
 
-###Atendees
+###Attendees
 
 ###Meeting Topics
 1. Review Design Requirements.

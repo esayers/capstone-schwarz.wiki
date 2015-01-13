@@ -7,18 +7,29 @@
 
 #sponsor Meetings
 
-## Sponsor Meeting for 1/13/15 11:00 AM - 12:00 PM
+## Sponsor Meeting for 1/13/15 11:00 AM - 11:38 PM
 ##Location
 Suite 20 conference room 05.
 
 ### Attendees
-1. 
+1. Ben
+2. Chi
+3. Devin
+4. Edward
+5. Eric
+6. Hanjae 
+7. Vernon 
 
 ###Meeting Topics
-1. Review Forums
+1. Review Forums.
+2. Review Project Design Requirements.
+3. Review Project Design solution methods.
+4. Discussed Budget.
+5. Review WPR.
 
 ###Decisions Made <br>
-
+2) the device should be able to detect a vehicle with a jammer and process the information as the vehicle drives by. <br>
+5) the WPR should not include a templet. <br>
 
 #Team Meetings
 ## Team Meeting for 1/12/15 10:00 AM - 11:40 AM

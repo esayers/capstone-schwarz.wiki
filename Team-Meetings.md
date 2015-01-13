@@ -2,6 +2,7 @@
 1. [Sponsor Meetings](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meetings)
    * [1/13/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-11315-1100-am---1200-pm)
 2. [Team Meetings](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meetings)
+   * [1/15/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-11515-1600--1800)
    * [1/12/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-11215-1000-am---1140-am)
    * [1/05/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-10515-1100-am--1200-am)
 
@@ -32,6 +33,20 @@ Suite 20 conference room 05.
 5) the WPR should not include a templet. <br>
 
 #Team Meetings
+## Team Meeting for 1/15/15 16:00 - 18:00
+###Location
+Suite 20 conference room 05.
+
+###Atendees
+
+###Meeting Topics
+1. Review Design Requirements.
+2. Discuss Project Solution Methods.
+3. Discuss Block Diagram.
+4. Discuss UML views.
+
+###Decisions Made <br>
+
 ## Team Meeting for 1/12/15 10:00 AM - 11:40 AM
 ###Location
 Suite 20 conference room.

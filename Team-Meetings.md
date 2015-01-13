@@ -5,7 +5,7 @@
    * [1/12/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-11215-1000-am---1140-am)
    * [1/05/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-10515-1100-am--1200-am)
 
-#sponsor Meetings
+#Sponsor Meetings
 
 ## Sponsor Meeting for 1/13/15 11:00 AM - 11:38 PM
 ##Location

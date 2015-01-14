@@ -9,9 +9,11 @@ Chirp-Style GPS Jammers](http://gps.mae.cornell.edu/Paper_F5_2_ION_GNSS_2013b.pd
 * [Signal Sorting Methods and Direction](http://www.phys.hawaii.edu/~anita/new/papers/militaryHandbook/sig-sort.pdf)
 
 ## FPGA
-* [An FPGA Implementation Feasibility Study of the Correlative Interferometer Direction Finding Algorithm - Part 2: In Depth](http://nutaq.com/en/blog/fpga-implementation-feasibility-study-correlative-interferometer-direction-finding-algorithm)
-* [ZedBoard Xilinx FPGA](http://zedboard.org/product/zedboard)
 * [7 Series FPGAs and Zynq-7000 All Programmable SoC XADC Dual 12-Bit 1 MSPS Analog-to-Digital Converter](http://www.xilinx.com/support/documentation/user_guides/ug480_7Series_XADC.pdf)
+* [An FPGA Implementation Feasibility Study of the Correlative Interferometer Direction Finding Algorithm - Part 2: In Depth](http://nutaq.com/en/blog/fpga-implementation-feasibility-study-correlative-interferometer-direction-finding-algorithm)
+* [Design and Implementation of Software Defined Radio 
+Using Xilinx System Generator](http://www.ijsrp.org/research-paper-1212/ijsrp-p1234.pdf)
+* [ZedBoard Xilinx FPGA](http://zedboard.org/product/zedboard)
 
 ## GPS and GPS Jammers
 * [4 Popular Methods of GPS Jammers](http://gpssystems.net/gps-jamming)

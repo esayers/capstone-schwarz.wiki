@@ -42,3 +42,6 @@ Jammers](http://gps.mae.cornell.edu/Paper_C3_3_ION_GNSS_2011b.pdf)
 * [Studying the Effects of Interference on GNSS 
 Signals](http://www.spirentfederal.com/gps/documents/Studying_the_Effects_of_Interference_on_GNSS_Signals.pdf)
 * [Wave Bubble](http://www.ladyada.net/make/wavebubble/)
+## In-phase Quadrature(I/Q) Signals and Data.
+* [What’s Your IQ – About Quadrature Signals](http://www.tek.com/blog/what%E2%80%99s-your-iq-%E2%80%93-about-quadrature-signals%E2%80%A6)
+* [Introduction to IQ-demodulation of RF-data](http://folk.ntnu.no/htorp/Undervisning/TTK10/IQdemodulation.pdf)

@@ -48,3 +48,4 @@ Signals](http://www.spirentfederal.com/gps/documents/Studying_the_Effects_of_Int
 ## In-phase Quadrature(I/Q) Signals and Data.
 * [What’s Your IQ – About Quadrature Signals](http://www.tek.com/blog/what%E2%80%99s-your-iq-%E2%80%93-about-quadrature-signals%E2%80%A6)
 * [Introduction to IQ-demodulation of RF-data](http://folk.ntnu.no/htorp/Undervisning/TTK10/IQdemodulation.pdf)
+* [Quadrature Signa;s: Complex, But Not Complicated](http://www.ieee.li/pdf/essay/quadrature_signals.pdf)

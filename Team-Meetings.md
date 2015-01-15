@@ -40,10 +40,11 @@ Suite 20 conference room 05.
 ###Attendees
 
 ###Meeting Topics
-1. Review Design Requirements.
-2. Discuss Project Solution Methods.
-3. Discuss Block Diagram.
-4. Discuss UML views.
+1. Obtain academic requirements and deadlines from Dr. Li.
+2. Review Design Requirements.
+3. Discuss Project Solution Methods.
+4. Discuss Block Diagram.
+5. Discuss UML views.
 
 ###Decisions Made <br>
 

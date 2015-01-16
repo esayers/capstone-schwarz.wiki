@@ -53,7 +53,7 @@ Suite 20 conference room 05.
 ###Attendees
 
 ###Meeting Topics
-1. Obtain academic requirements and deadlines from Dr. Li.
+1. <s>Obtain academic requirements and deadlines from Dr. Li.
 2. Review Design Requirements.
 3. Discuss Project Solution Methods.
 4. Discuss Block Diagram.

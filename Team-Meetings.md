@@ -15,6 +15,7 @@ Suite 20 conference room 05.
 
 ### Attendees
 
+
 ### Meeting Topics
 1. submit Requirements 
 
@@ -51,15 +52,21 @@ Suite 20 conference room 05.
 Suite 20 conference room 05.
 
 ###Attendees
+1. Ben
+2. Chi
+3. Devin
+4. Edward
 
 ###Meeting Topics
 1. <s>Obtain academic requirements and deadlines from Dr. Li.
 2. Review Design Requirements.
 3. Discuss Project Solution Methods.
-4. Discuss Block Diagram.
-5. Discuss UML views.
+4. <s>Discuss Block Diagram.
+5. <s>Discuss UML views.
 
 ###Decisions Made <br>
+2) I/Q data will be the input signal for possessing, We need to be able to detect the signal in a reasonable time (as a truck is driving by). <br>
+3) we must determine how to preform signal analysis techniques on I/Q Date, we must determine how in input I/Q data to the FPGA for processing. <br>
 
 ## Team Meeting for 1/12/15 10:00 AM - 11:40 AM
 ###Location

@@ -9,19 +9,25 @@
 
 #Sponsor Meetings
 
-## Sponsor Meeting for 1/20/15 11:00 AM - 12:00 PM
+## Sponsor Meeting for 1/20/15 11:00 AM - 11:40 PM
 ##Location
 Suite 20 conference room 05.
 
 ### Attendees
-
+1. Ben
+2. Chi
+3. Devin
+4. Edward
+5. Rocky
+6. Vernon
 
 ### Meeting Topics
 1. Review Requirements
- 
+2. Review I/Q signal Possessing. 
+3. Discuss Resources
 
 ###Decisions Made <br>
-
+1) Device should have a range of about four lanes of traffic for a signal transmitting at 0db. <br>
 
 ## Sponsor Meeting for 1/13/15 11:00 AM - 11:38 PM
 ##Location

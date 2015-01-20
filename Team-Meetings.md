@@ -17,7 +17,8 @@ Suite 20 conference room 05.
 
 
 ### Meeting Topics
-1. submit Requirements 
+1. Review Requirements
+ 
 
 ###Decisions Made <br>
 

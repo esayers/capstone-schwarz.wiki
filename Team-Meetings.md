@@ -1,7 +1,7 @@
 ###Table of Contents
 1. [Sponsor Meetings](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meetings)
    * [1/27/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-12715-1100-am---1200-pm)
-   * [1/20/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-12015-1100-am---1200-pm)
+   * [1/20/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-12015-1100-am---1140-pm)
    * [1/13/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-11315-1100-am---1138-pm)
 2. [Team Meetings](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meetings)
    * [1/21/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-12115-1910---2018)
@@ -11,7 +11,7 @@
 
 #Sponsor Meetings
 
-## Sponsor Meeting for 1/27/15 11:00 AM - 11:40 PM
+## Sponsor Meeting for 1/27/15 11:00 AM - 12:00 PM
 ##Location
 Suite 20 conference room 05.
 

@@ -51,9 +51,29 @@ Suite 20 conference room 05.
 
 ###Decisions Made <br>
 2) the device should be able to detect a vehicle with a jammer and process the information as the vehicle drives by. <br>
-5) the WPR should not include a templet. <br>
+5) the WPR should not include a template. <br>
 
 #Team Meetings
+
+## Team Meeting for 1/21/15 19:10 - 20:18
+###Location
+suite 150
+
+###Attendees
+1. Ben
+2. Chi
+3. Devin
+4. Edward
+
+###Meeting Topics
+1. review Project Schedule
+2. Review/Revise Requirements Document
+3. Discuss FFT Basics
+4. Discuss next weeks agenda
+ 
+###Decisions Made <br>
+1) Edward can start a UML view Draft on the 28th, finale draft will be due on 2/12/15 <br>
+
 ## Team Meeting for 1/15/15 16:00 - 18:00
 ###Location
 Suite 20 conference room 05.

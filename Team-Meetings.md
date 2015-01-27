@@ -4,6 +4,7 @@
    * [1/20/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-12015-1100-am---1140-pm)
    * [1/13/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-11315-1100-am---1138-pm)
 2. [Team Meetings](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meetings)
+   * [1/28/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-12815-1840---1940)
    * [1/21/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-12115-1910---2018)
    * [1/15/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-11515-1600---1800)
    * [1/12/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-11215-1000-am---1140-am)
@@ -66,6 +67,18 @@ Suite 20 conference room 05.
 5) the WPR should not include a template. <br>
 
 #Team Meetings
+
+## Team Meeting for 1/28/15 18:40 - 19:40
+###Location
+suite 150
+
+###Attendees
+
+###Meeting Topics
+1. Project Proposal
+2.  
+
+###Decisions Made <br>
 
 ## Team Meeting for 1/21/15 19:10 - 20:18
 ###Location

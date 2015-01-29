@@ -68,15 +68,19 @@ Suite 20 conference room 05.
 
 #Team Meetings
 
-## Team Meeting for 1/28/15 18:40 - 19:40
+## Team Meeting for 1/28/15 18:40 - 20:11
 ###Location
 suite 150
 
 ###Attendees
+1. chi
+2. Devin
+3. Edward
+4. Hanjae
 
 ###Meeting Topics
-1. Project Proposal
-2.  
+1. Project Proposal revision
+
 
 ###Decisions Made <br>
 

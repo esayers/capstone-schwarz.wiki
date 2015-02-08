@@ -14,7 +14,7 @@
    * [1/05/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-10515-1100-am--1200-am)
 
 #Sponsor Meetings
-## Sponsor Meeting for 2/10/15 11:00 AM - 11:38 PM
+## Sponsor Meeting for 2/10/15 11:00 AM - 12:00 PM
 ##Location
 Suite 20 conference room 05.
 

@@ -1,11 +1,11 @@
 ###Table of Contents
 1. [Sponsor Meetings](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meetings)
-   * [2/03/15]((https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-20315-1100-am---1138-pm)
+   * [2/03/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-20315-1100-am---1138-pm)
    * [1/27/15 (Cancelled)](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-12715-1100-am---1200-pm)
    * [1/20/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-12015-1100-am---1140-pm)
    * [1/13/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-11315-1100-am---1138-pm)
 2. [Team Meetings](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meetings)
-   * [2/04/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-20415-1840---2002))
+   * [2/04/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-20415-1840---2002)
    * [1/28/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-12815-1840---2011)
    * [1/21/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-12115-1910---2018)
    * [1/15/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-11515-1600---1800)

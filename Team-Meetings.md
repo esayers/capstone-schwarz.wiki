@@ -19,6 +19,12 @@
 Suite 20 conference room 05.
 
 ### Attendees
+1. Ben
+2. Chi
+3. Devin
+4. Edward
+5. Hanjae
+6. Vernon
 
 ### Meeting Topics
 1. Program inputs
@@ -27,7 +33,10 @@ Suite 20 conference room 05.
 4. Week tasks
 
 ###Decisions Made <br>
-
+1. user inputs should include data input method, clear page up page down, home.
+2. program outputs include data log, LCD display,
+3. program will have a read signal sample from SD card function, FFT function, check for CW, Pulse, Chirp jammer functions, wright to display function, and wright a log of events to the SD card as a text file.
+4. Ben is working on reading sample data tar file to matlab, Hanjae is finishing the project proposal document, Edward is looking up gps modal and checking if we can wright and read from the SD fast enough, Chi is working on block diagrams, and Devin is working on project schedule. 
 
 ## Sponsor Meeting for 2/03/15 11:00 AM - 11:38 PM
 ##Location

@@ -1,49 +1,37 @@
 ###Table of Contents
 1. [Sponsor Meetings](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meetings)
-   * [2/10/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-21015-1100-am---1200-pm)
-   * [2/03/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-20315-1100-am---1138-pm)
    * [1/27/15 (Cancelled)](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-12715-1100-am---1200-pm)
    * [1/20/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-12015-1100-am---1140-pm)
    * [1/13/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-11315-1100-am---1138-pm)
 2. [Team Meetings](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meetings)
-   * [2/04/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-20415-1840---2002)
-   * [1/28/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-12815-1840---2011)
+   * [1/28/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-12815-1840---1940)
    * [1/21/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-12115-1910---2018)
    * [1/15/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-11515-1600---1800)
    * [1/12/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-11215-1000-am---1140-am)
    * [1/05/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-10515-1100-am--1200-am)
 
 #Sponsor Meetings
-## Sponsor Meeting for 2/10/15 11:00 AM - 12:00 PM
+
+## Sponsor Meeting for 1/27/15 11:00 AM - 12:00 PM
 ##Location
 Suite 20 conference room 05.
 
 ### Attendees
+ 1. ben
 
 ### Meeting Topics
-1. Program inputs
-2. Program outputs
-3. program blocks
-4. Week tasks
 
 ###Decisions Made <br>
 
 
-## Sponsor Meeting for 2/03/15 11:00 AM - 11:38 PM
+
+## Sponsor Meeting for 1/27/15 11:00 AM - 12:00 PM
 ##Location
 Suite 20 conference room 05.
 
 ### Attendees
-1. Ben
-2. Chi
-3. Devin
-4. Edward
-5. Hanjae
-6. Vernon
 
 ### Meeting Topics
-1. Project Specifications
-2. Group Tasks
 
 ###Decisions Made <br>
 
@@ -93,26 +81,6 @@ Suite 20 conference room 05.
 
 #Team Meetings
 
-## Team Meeting for 2/04/15 18:40 - 20:02
-###Location
-suite 150
-
-###Attendees
-1. Ben
-2. chi
-3. Devin
-4. Edward
-5. Hanjae
-
-###Meeting Topics
-1. Block Diagram
-2. Data Input Method
-3. Data Output / User Interface
-
-###Decisions Made <br>
-2. I/Q data will be imported via SD card.
-3. Users will be notified by a LCD screen. the FPGA will communicate with the LCD through a P-Mod interface.
-
 ## Team Meeting for 1/28/15 18:40 - 20:11
 ###Location
 suite 150
@@ -125,6 +93,7 @@ suite 150
 
 ###Meeting Topics
 1. Project Proposal revision
+
 
 ###Decisions Made <br>
 

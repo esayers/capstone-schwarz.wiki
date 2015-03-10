@@ -1,6 +1,8 @@
 ###Table of Contents
 1. [Sponsor Meetings](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meetings)
-   * [2/17/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-21715-1100-am---1200-pm)
+   * [3/03/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-21715-1100-am---1138-pm)
+   * [2/24/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-21715-1100-am---1138-pm)   
+   * [2/17/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-21715-1100-am---1140-pm)
    * [2/10/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-21015-1100-am---1200-pm)
    * [2/03/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-20315-1100-am---1138-pm)
    * [1/27/15 (Cancelled)](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-12715-1100-am---1200-pm)
@@ -15,18 +17,68 @@
    * [1/05/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-10515-1100-am--1200-am)
 
 #Sponsor Meetings
-## Sponsor Meeting for 2/17/15 11:00 AM - 12:00 PM
+## Sponsor Meeting for 3/03/15 11:00 AM - 11:38 PM
 ##Location
 Suite 20 conference room 05.
 
 ### Attendees
-1. Project time line
-2. group task
+1. Ben
+2. Chi
+3. Devin
+4. Vernon
+5. Rocky
 
+(Sick- Edward, Hanjae)
 ### Meeting Topics
-
+1. Review Project Proposal
+2. Review Gantt Chart
 
 ###Decisions Made <br>
+1) Added source code and test bench to project deliverables
+
+## Sponsor Meeting for 2/24/15 11:00 AM - 11:38 PM
+##Location
+Suite 20 conference room 05.
+
+### Attendees
+1. Ben
+2. Chi
+3. Devin
+4. Edward
+5. Hanjae
+6. Vernon
+7. Rocky
+8. Dr. Li
+
+### Meeting Topics
+1.Discuss modular inputs format and outputs.
+2. set a time to work on the project as a group
+
+###Decisions Made <br>
+1) FFT takes fixed point or float, FFT input can be streamed or an array, FFT outputs as fixed point or float. <br>
+tar file outputs as 32 point float. <br>
+user inputs act as interrupts. <br>
+2) group will meet on 02/25/15 at 18:40 to 20:40 to work on the project and finish project proposal. <br>
+
+## Sponsor Meeting for 2/17/15 11:00 AM - 11:40 PM
+##Location
+Suite 20 conference room 05.
+
+### Attendees
+1. Ben
+2. Chi
+3. Devin
+4. Edward
+5. Hanjae
+6. Vernon
+
+### Meeting Topics
+1. go over criteria for project proposal
+2. Identify Project constraints
+3. discuss next week's tasks
+
+###Decisions Made <br>
+ 2) constraints include 12v DC supply, processor speed, data log size, and budget.<br>
 
 ## Sponsor Meeting for 2/10/15 11:00 AM - 12:00 PM
 ##Location
@@ -145,6 +197,8 @@ suite 150
 2. Devin
 3. Edward
 4. Hanjae
+
+(sick-Ben)
 
 ###Meeting Topics
 1. Project Proposal revision

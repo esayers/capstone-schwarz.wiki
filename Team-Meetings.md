@@ -1,5 +1,7 @@
 ###Table of Contents
 1. [Sponsor Meetings](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meetings)
+   * [3/31/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-33115-1100-am---1150-pm)
+   * [3/24/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-32415-1100-am---1141-pm)
    * [3/03/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-30315-1100-am---1138-pm)
    * [2/24/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-22415-1100-am---1138-pm)   
    * [2/17/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-21715-1100-am---1140-pm)
@@ -17,6 +19,51 @@
    * [1/05/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-10515-1100-am--1200-am)
 
 #Sponsor Meetings
+
+## Sponsor Meeting for 3/24/15 11:00 AM - 11:41 PM
+##Location
+Suite 20 conference room 05.
+
+### Attendees
+1. Ben
+2. Chi
+3. Devin
+4. Vernon
+5. Eric
+
+### Meeting Topics
+1) presentation info update
+2) project status update
+
+### Decisions Made <br>
+1. Devin will complete attenuation program <br>
+2. Ben continuing jamming detection algorithm <br>
+3. Edd researching how to get IP and Linix to run on the FPGA together <br>
+
+## Sponsor Meeting for 3/24/15 11:00 AM - 11:41 PM
+##Location
+Suite 20 conference room 05.
+
+### Attendees
+1. Ben
+2. Chi
+3. Devin
+4. Vernon
+
+### Meeting Topics
+1) How to place orders with R&S
+2) go over presentation requirements
+3) update what was been completed over finals and dead week.
+4) review what needs to get done
+
+### Decisions Made <br>
+1. Devin will design an attenuation program <br>
+2. Devin will construct a bill of materials <br>
+3. Devin will reserve the meeting room for the term from 10:00 to 12:00 AM
+3. Edd will place an order for the LCD <br>
+4. Ben will continue working on jamming detection algorithm.
+5. Chi and Hanje will research signal filtering.
+
 ## Sponsor Meeting for 3/03/15 11:00 AM - 11:38 PM
 ##Location
 Suite 20 conference room 05.

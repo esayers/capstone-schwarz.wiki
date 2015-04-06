@@ -60,9 +60,9 @@ Suite 20 conference room 05.
 1) Devin will design an attenuation program <br>
 2) Devin will construct a bill of materials <br>
 3) Devin will reserve the meeting room for the term from 10:00 to 12:00 AM
-3) Edd will place an order for the LCD <br>
-4) Ben will continue working on jamming detection algorithm. <br>
-5) Chi and Hanje will research signal filtering. <br>
+4) Edd will place an order for the LCD <br>
+5) Ben will continue working on jamming detection algorithm. <br>
+6) Chi and Hanje will research signal filtering. <br>
 
 ## Sponsor Meeting for 3/03/15 11:00 AM - 11:38 PM
 ##Location

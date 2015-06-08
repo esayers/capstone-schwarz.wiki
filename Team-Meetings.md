@@ -27,7 +27,7 @@
 
 #Sponsor Meetings
 
-## Sponsor Meeting for 6/02/15 11:06 AM - 11:48 AM
+## Sponsor Meeting for 6/02/15 11:00 AM - 11:48 AM
 ##Location
 Suite 20 conference room 05.
 

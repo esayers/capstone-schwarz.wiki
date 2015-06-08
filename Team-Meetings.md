@@ -1,5 +1,11 @@
 ###Table of Contents
 1. [Sponsor Meetings](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meetings)
+   * [6/02/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-60215-1100-am---1143-am)
+   * [5/19/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-51915-1106-am---1148-am)
+   * [5/12/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-51215-1100-am---1141-am)
+   * [4/28/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-42815-1100-am---1138-am)
+   * [4/21/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-42115-1100-am---1215-pm)
+   * [4/14/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-41415-1100-am---1142-am)
    * [4/07/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-40715-1100-am---1210-pm)
    * [3/31/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-33115-1100-am---1150-am)
    * [3/24/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#sponsor-meeting-for-32415-1100-am---1141-am)
@@ -20,6 +26,132 @@
    * [1/05/15](https://github.com/esayers/capstone-schwarz/wiki/Team-Meetings#team-meeting-for-10515-1100-am--1200-pm)
 
 #Sponsor Meetings
+
+## Sponsor Meeting for 5/19/15 11:06 AM - 11:48 AM
+##Location
+Suite 20 conference room 05.
+
+### Attendees
+1. Ben
+2. Chi
+3. Devin
+4. Ed
+5. Hanje
+5. Dr.Li
+6. Erik
+7. Vernon
+
+
+### Meeting Topics
+1. project update
+2. Poster Board
+3. Final report
+
+### Decisions Made <br>
+3) Final Report is a group report including individual team member tasks and a retrospective
+
+
+## Sponsor Meeting for 5/19/15 11:06 AM - 11:48 AM
+##Location
+Suite 20 conference room 05.
+
+### Attendees
+1. Ben
+2. Chi
+3. Devin
+4. Ed
+5. Hanje
+5. Rocky
+
+### Meeting Topics
+1. Signal Possessing time
+2. Poster Requirements
+3. Project Update
+
+### Decisions Made <br>
+1) it is fine that the signal takes 20 seconds from time sent to time returned for signal possessing.
+
+
+## Sponsor Meeting for 5/12/15 11:00 AM - 11:41 AM
+##Location
+Suite 20 conference room 05.
+
+### Attendees
+1. Ben 
+2. Devin
+3. Ed
+4. Hanje
+5. Vernon
+
+### Meeting Topics
+1. Project Update
+2. Next weeks plan
+
+### Decisions Made <br>
+2) continue on getting the FPGA to work, Devin will start working on the poster board.
+
+## Sponsor Meeting for 4/28/15 11:00 AM - 11:38 AM
+##Location
+Suite 20 conference room 05.
+
+### Attendees
+1. Chi
+2. Devin
+3. Ed
+4. Hanje
+5. Vernon
+
+Ben-Sick
+
+
+### Meeting Topics
+1. Progress update
+2. next weeks plan
+
+### Decisions Made <br>
+2) Devin will meet with Chi to help with the test plan, meet with ed to work on getting the FPGA up, and meet with been. Edd will work on sending data to the FPGA Via Ethernet, Ben will work on converting the main algorithm to C.
+
+
+## Sponsor Meeting for 4/21/15 11:00 AM - 12:15 PM
+##Location
+Suite 20 conference room 05.
+
+### Attendees
+1. Ben
+2. Chi
+3. Devin
+5. Ed
+8. Dr.Li
+7. Vernon
+8. Rocky
+9. Kevin
+
+### Meeting Topics
+1) digital signal possessing techniques
+
+### Decisions Made <br>
+1) N/A
+
+
+## Sponsor Meeting for 4/14/15 11:00 AM - 11:42 AM
+##Location
+Suite 20 conference room 05.
+
+### Attendees
+1. Ben
+2. Devin
+3. Ed
+4. Vernon
+
+### Meeting Topics
+1. How to source data into the FPGA
+2. Ethernet protocol
+3. testing Ethernet
+
+### Decisions Made <br>
+1) Ethernet is a valid option for sourcing data into the FPGA.
+3) TCP connection should just work but to verify proper transfer of data test sent and received data.
+
 
 ## Sponsor Meeting for 4/07/15 11:00 AM - 12:10 PM
 ##Location
